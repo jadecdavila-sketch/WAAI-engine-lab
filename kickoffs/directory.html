@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pod kickoff times</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<link rel="stylesheet" href="picker.css">
+</head>
+<body data-pod="directory">
+<header class="hero">
+  <div class="inner">
+    <p class="brand">WAAI AI Engine Lab</p>
+    <h1><span id="podname"></span> pod kickoff</h1>
+    <p class="lede">Tap every time you can make. We'll hold the one that works for the most people.</p>
+  </div>
+</header>
+<main class="inner">
+  <section class="name">
+    <h2><label for="myname">Your name</label></h2>
+    <input type="text" id="myname" maxlength="60" autocomplete="name" placeholder="First and last name">
+    <p class="status" id="status" role="status"></p>
+  </section>
+  <section>
+    <h2>Half-hour kickoff times</h2>
+    <div class="opts" id="options"></div>
+  </section>
+  <section>
+    <h2>Working best so far</h2>
+    <ul class="leaders" id="leaders"></ul>
+  </section>
+</main>
+<script src="config.js?v=5"></script>
+<script src="picker.js?v=1"></script>
+</body>
+</html>
