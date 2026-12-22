@@ -15,7 +15,7 @@ window.KICKOFFS = {
       ]
     },
     volunteer: {
-      name: "Volunteer hub",
+      name: "Volunteer Hub",
       options: [
         { id: "vol-0103-1700", date: "2027-01-03", start: "17:00" },
         { id: "vol-0104-1300", date: "2027-01-04", start: "13:00" },
