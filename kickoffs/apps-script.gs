@@ -2,6 +2,8 @@
 // Paste this into the Sheet's Extensions > Apps Script, then Deploy > New deployment > Web app
 // (Execute as: Me, Who has access: Anyone). The web app URL goes into kickoffs/config.js.
 
+/** @OnlyCurrentDoc Limits the script to this one Sheet when Google asks for permission. */
+
 const SHEET_NAME = 'Picks';
 const HEADERS = ['Updated', 'Pod', 'Name', 'Picks', 'Voter ID'];
 
