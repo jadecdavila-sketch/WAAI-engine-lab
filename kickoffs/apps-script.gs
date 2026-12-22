@@ -7,7 +7,11 @@ const HEADERS = ['Updated', 'Pod', 'Name', 'Picks', 'Voter ID'];
 
 function sheet_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
-  const sh = ss.getSheetByName(SHEET_NAME) || ss.insertSheet(SHEET_NAME);
+  let sh = ss.getSheetByName(SHEET_NAME);
+  if (!sh) {
+    const first = ss.getSheets()[0];
+    sh = first.getLastRow() === 0 ? first.setName(SHEET_NAME) : ss.insertSheet(SHEET_NAME);
+  }
   if (sh.getLastRow() === 0) {
     sh.appendRow(HEADERS);
     sh.setFrozenRows(1);
@@ -66,7 +70,9 @@ function doPost(e) {
     // Same browser first. Then the same full name, so a second device updates the row.
     const hit = mine.find(r => r.id === id) || mine.find(r => r.name.toLowerCase() === name.toLowerCase());
     const values = [new Date(), pod, name, picks.join(', '), id];
-    if (hit) {
+    if (!picks.length) {
+      if (hit) sh.deleteRow(hit.row); // unticking everything removes the person
+    } else if (hit) {
       sh.getRange(hit.row, 1, 1, 5).setValues([values]);
     } else {
       sh.appendRow(values);
