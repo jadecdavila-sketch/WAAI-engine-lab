@@ -2,7 +2,7 @@
 // Times are Eastern, 24-hour. Keep each id unique. Changing an id drops the picks saved for it.
 window.KICKOFFS = {
   // Paste the Apps Script web app URL here (it ends in /exec).
-  endpoint: "",
+  endpoint: "https://script.google.com/macros/s/AKfycbwprhCkiLkcfMXt9JDXxQzEmmRYAm9-4FvB0Og8CL9RvQQ3WvuoQ97huo1qBhrggmem/exec",
   minutes: 30,
   pods: {
     sales: {
