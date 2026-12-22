@@ -36,7 +36,7 @@ window.KICKOFFS = {
       name: "Member directory",
       options: [
         { id: "dir-0103-2000", date: "2027-01-03", start: "20:00" },
-        { id: "dir-0104-1400", date: "2027-01-04", start: "14:00" },
+        { id: "dir-0104-1700", date: "2027-01-04", start: "17:00" },
         { id: "dir-0105-1700", date: "2027-01-05", start: "17:00" },
         { id: "dir-0108-1430", date: "2027-01-08", start: "14:30" }
       ]
